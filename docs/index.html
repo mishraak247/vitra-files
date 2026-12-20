@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VitraFiles — local-first glass file manager</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="orb a"></div><div class="orb b"></div>
+<main class="shell">
+  <header>
+    <div><h1 id="title">VitraFiles</h1><p id="subtitle"></p><p class="note" id="localNote"></p></div>
+    <div class="actions">
+      <button id="openFolder"></button>
+      <button id="demoBtn" class="ghost"></button>
+      <select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select>
+    </div>
+  </header>
+  <section class="toolbar glass">
+    <input id="search" type="search">
+    <select id="category"></select>
+    <select id="sort"><option value="name"></option><option value="size"></option><option value="modified"></option></select>
+    <label><input type="checkbox" id="favOnly"> <span id="favLabel"></span></label>
+    <span id="summary"></span>
+  </section>
+  <section class="layout">
+    <div id="grid" class="grid" role="list"></div>
+    <aside class="preview glass"><h2 id="previewTitle"></h2><div id="previewBody"></div>
+      <div class="tagrow"><input id="tagInput"><button id="addTag"></button></div>
+    </aside>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body></html>

@@ -1,0 +1,9 @@
+{
+  "name": "vitra-files",
+  "version": "0.1.0",
+  "description": "VitraFiles — local-first glass file manager and preview organizer. Offline, EN/HI/MR, MIT.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {"test": "node --test", "demo": "python3 -m http.server 8000 --directory docs"},
+  "keywords": ["file-manager","local-first","glassmorphism","preview","tags","favorites","hindi","marathi","offline","privacy"]
+}
